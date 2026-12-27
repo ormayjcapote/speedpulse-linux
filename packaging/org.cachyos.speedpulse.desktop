@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=SpeedPulse
+GenericName=Internet Speed Test
+GenericName[es]=Test de Velocidad de Internet
+Comment=Native GTK4 internet speed test with Download, Upload, Ping, Jitter, and CSV export
+Comment[es]=Test de velocidad nativo con Descarga, Subida, Ping, Jitter y exportación CSV
+Exec=speedpulse-linux
+Icon=org.cachyos.speedpulse
+Terminal=false
+Categories=Network;Utility;GTK;
+Keywords=speedtest;internet;mbps;ping;jitter;cachyos;
+StartupNotify=true
+StartupWMClass=org.cachyos.speedpulse
